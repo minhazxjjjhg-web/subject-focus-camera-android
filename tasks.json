@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Android: Build debug APK (requires local Gradle + Android SDK)",
+      "type": "shell",
+      "command": "gradle",
+      "args": ["--no-daemon", "assembleDebug"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}
